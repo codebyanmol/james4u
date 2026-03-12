@@ -44,7 +44,7 @@ Currently diving into **React, Vue, GSAP, and Linux mastery**.
 - OSINT & automation  
 
 ## 📫 Contact
-[example@gmail.com](mailto:example@gmail.com)  
+[example@gmail.com](mailto:codebyanmol@gmail.com)  
 
 ## 👨‍💻 Portfolio
 All my projects: [Portfolio Link](#)  
