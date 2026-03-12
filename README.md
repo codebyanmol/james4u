@@ -17,20 +17,42 @@
 </div>
 
 ###
+# Hi, I'm James 👋
 
-<h1 align="center">hey there 👋</h1>
+I'm a Python developer, web developer, and Linux enthusiast. I love building tools, tweaking systems, and pushing my skills to the next level.  
 
-###
+---
 
-<h3 align="left">👩‍💻  About Me</h3>
+## 🔭 Current Work
+**Python Developer** – building projects that automate, optimize, and explore new possibilities.  
+[Project Link](#)  
 
-###
+## 👯 Collaboration
+Looking to team up on **web apps, automation scripts, and Linux customization projects**.  
+[Project Link](#)  
 
-<p align="left">I'm ... from ....<br><br>- 🔭 I’m working as ...<br>- 📚 I'm currently learning ...<br>- ⚡ In my free time I ...</p>
+## 🤝 Help Needed
+Always open to learning advanced **frameworks, OS-level programming, and modern web tech**.  
+[Project Link](#)  
 
-###
+## 🌱 Learning
+Currently diving into **React, Vue, GSAP, and Linux mastery**.  
 
-<h3 align="left">🛠 Language and tools</h3>
+## 💬 Ask Me About
+- Python & web development  
+- Linux, Arch, and system customization  
+- OSINT & automation  
+
+## 📫 Contact
+[example@gmail.com](mailto:example@gmail.com)  
+
+## 👨‍💻 Portfolio
+All my projects: [Portfolio Link](#)  
+
+---
+
+### ⚡ Fun Fact
+I don’t just code—I tweak, optimize, and make everything run smoother. Arch Linux isn’t just an OS, it’s a lifestyle. 😎
 
 ###
 
